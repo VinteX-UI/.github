@@ -1,4 +1,4 @@
-# 🌐 relteX
+#  relteX
 
 ![npm](https://img.shields.io/npm/v/reltex)
 ![build](https://img.shields.io/github/actions/workflow/status/relteX-org/relteX/ci.yml?label=build)
